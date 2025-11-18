@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="orderForm">
+    <label>Ad Soyad:</label>
+    <input id="fullname" type="text" name="fullname" required>
+
+    <label>Telefon nomresi:</label>
+    <input id="tel" type="tel" name="phone" required>
+
+    <label>Ünvan:</label>
+    <textarea id="address" name="address" rows="3" required></textarea>
+
+    <button id="submitButton" type="submit">Sifarisi Gönder</button>
+  </form> 
+
+<div id="popup" class="hidden">
+  <div class="popup-content">
+    <p> Sifarisi tesdiqleyirsiniz?</p>
+    <button id="yesBtn">Beli</button>
+    <button id="noBtn">Xeyr</button>
+  </div>
+    </div>
+    <div id="successPopup" class="hidden">
+      <div class="box">
+        <p>Sifariş təsdiqləndi!</p>
+        <button id="okBtn">OK</button>
+      </div>
+    </div>
+     <script src="order.js"></script>
+
+</body>
+</html>
